@@ -17,6 +17,13 @@ Now, you're ready to check out as that branch.
 ```sh
 $ git checkout remote-branch
 ```
+
+If you had never checked out as that branch before, you are good to go.
+
+In any other case, you need to actually bring the remote changes to your local branch.
+```
+$ git pull --rebase
+```
 After this, you should be viewing everything according to the latest commit in `remote-branch`!
 
 ## Step 3: Review time
