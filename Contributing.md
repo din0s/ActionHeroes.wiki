@@ -31,17 +31,16 @@ By doing that, if a specific commit is faulty, then we can safely revert it with
 You can read more about the importance of atomic commits [here](https://www.freshconsulting.com/atomic-commits/).
 
 ### Rebasing
-Apart from that, a good common practice is to **rebase** your branch often, to make sure that your changes don't go against the development of the master branch.
+Apart from that, a good common practice is to **rebase** your branch often enough, to make sure that your changes don't go against the development of the master branch.
 What rebasing does, is to apply your changes (i.e. commits) on top of the latest commit of the branch you're rebasing to.
 This means that your branch, and subsequently your PR, will be able to be merged without any conflicts.
-In case that a commit of yours does conflict with one on the branch you're rebasing to, then you have to resolve it by specifying which pieces of code should be kept from the upstream branch and which ones should be kept from yours.
 You can only rebase when your working directory doesn't have unstaged and/or uncommitted changes. In other words, you have to either `git stash` your changes or `git commit` them.
 ```sh
 $ git fetch origin master
 $ git rebase origin/master
 ```
 
-When you rebase, git will attempt to _apply your commits_ on top of each commit you've missed from the target branch.
+#### Conflict Resolution
 If any conflicts emerge, you will have to manually fix them by editing the source files.
 For each conflict, you will see the lines that differ between the two versions and you will have to decide which of them should come from the remote branch, which of them should come from your own branch and which ones need manual intervention, where you may need to rewrite your code to fit along with the existing one.
 
@@ -51,7 +50,7 @@ $ git add .
 $ git rebase --continue
 ```
 
-If, during this process, something goes wrong and your project breaks for whatever reason, you can resort to using `git rebase --abort`, and everything will revert back to how they previously were on your own branch as if you never started the rebase process.
+If during this process, something goes wrong and your project breaks for whatever reason, you can resort to using `git rebase --abort`, and everything will revert back to how they previously were on your own branch as if you never started the rebase process.
 
 ### Stashing/committing
 **Stashing** takes all of your changes and *hides them*, reverting back to the state of your previous commit.
