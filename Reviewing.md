@@ -6,7 +6,7 @@ This can potentially cause issues when you pull the changes from another branch 
 
 After you've done so, `git status` should so that there's **nothing to commit, working tree clean**.
 
-## Step 2: Fetching the remote branch locally
+## Step 2: Fetch the remote branch locally
 First of all, you have to update your project with information about the remote branch.
 ```sh
 $ git fetch origin remote-branch
