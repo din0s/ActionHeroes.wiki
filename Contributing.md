@@ -1,6 +1,6 @@
 This wiki page will guide you through all steps needed to contribute to this project.
 
-### Notice
+#### Notice
 
 If you don't have write access to this repository, you will need to first fork the project.
 
@@ -9,20 +9,20 @@ You should use your own repository's URL instead of the one that's being used in
 Also, make sure to add this repository as a remote in order to fetch the changes and rebase on them.
 
 # Setting up your environment
-### Step 1: Download the project to your computer
+### Download the project to your computer
 ```sh
 $ git clone https://github.com/din0s/ActionHeroes.git
 Cloning into 'ActionHeroes'...
 $ cd ActionHeroes/
 ```
 
-### Step 2: Create a branch for your feature/fix
+### Create a branch for your feature/fix
 ```sh
 $ git checkout -b my-branch
 Switched to a new branch 'my-branch'
 ```
 
-### Step 3: Development
+# Development
 When you're adding new features, keep in mind that your commits should be as much **atomic** as possible.
 This means that the changes introduced in one commit should be strictly related to what the commit message claims to be.
 You should make sure that you don't add all of your functionality in one single commit but rather split it in smaller chunks of meaningful changes based on the part of the codebase that they touch.
@@ -61,7 +61,7 @@ This way, you can go back to the state you were right before you executed the co
 $ git reset --soft HEAD~1 # This indicates that we want to go back 1 commit, feel free to specify any number you want
                           # If, instead, you use --hard, then the commit will be undone but the changes will be LOST!
 ```
-### Step 4: Pushing your changes to the remote repository
+# Pushing your changes to the remote repository
 Since you're now ready to push your changes, you should first *make sure* your branch is up to date with the master branch.
 This is done through rebasing, which has been described above, and is very important in order to merge your PR.
 If your branch has diverted, which means there are differences between the files you've changed and the ones on the master, then you won't be able to merge at all and someone will have to resolve these **conflicts**!
@@ -74,7 +74,7 @@ If you are working on a change for more than a few days, you should still open o
 $ git push origin my-branch
 ``` 
 
-### Step 5: Opening a Pull Request
+# Opening a Pull Request
 Once you've reached this step, you will have to create a **detailed description** of everything you've worked on.
 The more in-depth you go, the more you'll help others understand what your changes will bring to the project.
 Try to go skim through every line you've changed (GitHub's preview when opening a PR helps with that) and explain what you're trying to accomplish with these changes.
