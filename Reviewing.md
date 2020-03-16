@@ -2,7 +2,7 @@ This wiki page will guide you through all steps required to review a Pull Reques
 
 ## Step 1: Save your current branch's state
 When you're working on your own branch, it's possible that you might have some changes that haven't been committed yet.
-This can potentially cause issues when you pull the changes from another branch so it's strongly recommended that you always either **stash** or **commit** these changes temporarily. More info on stashing and committing can be found on [this wiki guide](https://github.com/din0s/ActionHeroes/wiki/Contributing#development).
+This can potentially cause issues when you pull the changes from another branch so it's strongly recommended that you always either **stash** or **commit** these changes temporarily. More info on stashing and committing can be found on [this wiki guide](https://github.com/din0s/ActionHeroes/wiki/Contributing#stashingcommitting).
 
 After you've done so, `git status` should show that there's **nothing to commit, working tree clean**.
 
