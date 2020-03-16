@@ -39,7 +39,7 @@ $ git fetch origin master
 $ git rebase origin/master
 ```
 
-**Stashing** takes all of your changes and *hides them away*, so you will go back to the state of your previous commit.
+**Stashing** takes all of your changes and *hides them*, reverting back to the state of your previous commit.
 ```sh
 $ git stash       # This will save your current state and go back to the latest commit
 $ git stash pop   # This will restore your saved state if there are no conflicts
