@@ -32,7 +32,7 @@ Further than that, some key points that you need to keep in mind during this ste
 
 When reviewing, you can take notes and let the contributor know of what needs to be done differently.
 
-Don't be afraid to seem picky if you feel that the proposed changes will lead to a better quality overall for the project.
+Don't be afraid to seem picky if you feel that the proposed changes will lead to a better quality overall.
 
 ## Step 4: Submit your review
 After going through the code and testing the new functionality, you should add your review to the PR.
