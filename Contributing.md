@@ -23,12 +23,14 @@ Switched to a new branch 'my-branch'
 ```
 
 # Development
+### Atomic commits
 When you're adding new features, keep in mind that your commits should be as much **atomic** as possible.
 This means that the changes introduced in one commit should be strictly related to what the commit message claims to be.
 You should make sure that you don't add all of your functionality in one single commit but rather split it in smaller chunks of meaningful changes based on the part of the codebase that they touch.
 By doing that, if a specific commit is faulty, then we can safely revert it without undoing a big portion of the unrelated changes that would wrongfully be bundled with it.
 You can read more about the importance of atomic commits [here](https://www.freshconsulting.com/atomic-commits/).
 
+### Rebasing
 Apart from that, a good common practice is to **rebase** your branch often, to make sure that your changes don't go against the development of the master branch.
 What rebasing does, is to apply your changes (i.e. commits) on top of the latest commit of the branch you're rebasing to.
 This means that your branch, and subsequently your PR, will be able to be merged without any conflicts.
@@ -39,6 +41,19 @@ $ git fetch origin master
 $ git rebase origin/master
 ```
 
+When you rebase, git will attempt to _apply your commits_ on top of each commit you've missed from the target branch.
+If any conflicts emerge, you will have to manually fix them by editing the source files.
+For each conflict, you will see the lines that differ between the two versions and you will have to decide which of them should come from the remote branch, which of them should come from your own branch and which ones need manual intervention, where you may need to rewrite your code to fit along with the existing one.
+
+Once this is done, you will be prompted to stage these changes and then continue with the rebase.
+```sh
+$ git add .
+$ git rebase --continue
+```
+
+In the rare occasion where everything goes completely wrong, you can bail out with `git rebase --abort`, and everything will revert back to how they previously were on your own branch as if you never started the rebase process.
+
+### Stashing/committing
 **Stashing** takes all of your changes and *hides them*, reverting back to the state of your previous commit.
 ```sh
 $ git stash       # This will save your current state and go back to the latest commit
@@ -55,6 +70,7 @@ $ git status                                   # This command will show you whic
 $ git commit -m "Short & descriptive message"  # This is the message that will be shown in the history
 ```
 
+### Resetting
 Should you forget to include something in your previous commit, or if you noticed that there's an issue with it, you can **reset** your git history as long as you haven't pushed it to the remote repository yet.
 This way, you can go back to the state you were right before you executed the commit command.
 ```sh
