@@ -60,7 +60,7 @@ $ git stash pop   # This will restore your saved state if there are no conflicts
 $ git stash drop  # This will permanently DELETE your saved state
 ```
 
-**Committing** is more permanent (but can still be undone), since you are adding your changes to the git history of your branch. This is also safer since you can always revert back to a commit if some merge/rebase goes wrong.
+**Committing** is more permanent (but can still be undone), since you are adding your changes to the git history of your branch. This is also safer since you can always revert back to a commit if something goes wrong.
 You can commit your changes with the command `git add` followed by the files you want to commit.
 Remember that this should be done relatively often, whenever a set of changes can exist and function on its own.
 ```sh
