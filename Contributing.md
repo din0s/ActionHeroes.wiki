@@ -42,7 +42,7 @@ $ git rebase origin/master
 
 #### Conflict Resolution
 If any conflicts emerge, you will have to manually fix them by editing the source files.
-For each conflict, you will see the lines that differ between the two versions and you will have to decide which of them should come from the remote branch, which of them should come from your own branch and which ones need manual intervention, where you may need to rewrite your code to fit along with the existing one.
+For each conflict, you will see the lines that differ between the two versions and you will decide which of them should come from the remote branch, which of them should come from your own branch and which ones need manual intervention, where you may need to rewrite your code to fit along with the existing one.
 
 Once this is done, you will be prompted to stage these changes and then continue with the rebase.
 ```sh
@@ -60,7 +60,7 @@ $ git stash pop   # This will restore your saved state if there are no conflicts
 $ git stash drop  # This will permanently DELETE your saved state
 ```
 
-**Committing** is more permanent since you are adding your changes to the git history of your branch.
+**Committing** is more permanent (but can still be undone), since you are adding your changes to the git history of your branch. This is also safer since you can always revert back to a commit if some merge/rebase goes wrong.
 You can commit your changes with the command `git add` followed by the files you want to commit.
 Remember that this should be done relatively often, whenever a set of changes can exist and function on its own.
 ```sh
