@@ -33,7 +33,7 @@ Apart from that, a good common practice is to **rebase** your branch often, to m
 What rebasing does, is to apply your changes (i.e. commits) on top of the latest commit of the branch you're rebasing to.
 This means that your branch, and subsequently your PR, will be able to be merged without any conflicts.
 In case that a commit of yours does conflict with one on the branch you're rebasing to, then you have to resolve it by specifying which pieces of code should be kept from the upstream branch and which ones should be kept from yours.
-You can only rebase when your working directory doesn't have unstaged or uncommitted changes. In other words, you have to either `git stash` your changes or `git commit` them.
+You can only rebase when your working directory doesn't have unstaged and/or uncommitted changes. In other words, you have to either `git stash` your changes or `git commit` them.
 ```sh
 $ git fetch origin master
 $ git rebase origin/master
