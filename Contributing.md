@@ -4,20 +4,20 @@ This wiki page will guide you through all steps needed to contribute to this pro
 
 If you don't have write access to this repository, you will need to first fork the project.
 
-After that, you should use your own repository's URL instead of the one that's being used in the examples below.
+You should use your own repository's URL instead of the one that's being used in the examples below.
 
-You should also add this repository as an upstream remote, in order to fetch the changes and rebase on them.
+Also, make sure to add this repository as a remote in order to fetch the changes and rebase on them.
 
 # Setting up your environment
 ### Step 1: Download the project to your computer
 ```sh
 $ git clone https://github.com/din0s/ActionHeroes.git
 Cloning into 'ActionHeroes'...
+$ cd ActionHeroes/
 ```
 
 ### Step 2: Create a branch for your feature/fix
 ```sh
-$ cd ActionHeroes/
 $ git checkout -b my-branch
 Switched to a new branch 'my-branch'
 ```
