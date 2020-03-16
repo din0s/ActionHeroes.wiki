@@ -51,7 +51,7 @@ $ git add .
 $ git rebase --continue
 ```
 
-In the rare occasion where everything goes completely wrong, you can bail out with `git rebase --abort`, and everything will revert back to how they previously were on your own branch as if you never started the rebase process.
+If, during this process, something goes wrong and your project breaks for whatever reason, you can resort to using `git rebase --abort`, and everything will revert back to how they previously were on your own branch as if you never started the rebase process.
 
 ### Stashing/committing
 **Stashing** takes all of your changes and *hides them*, reverting back to the state of your previous commit.
